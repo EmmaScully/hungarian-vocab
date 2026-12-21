@@ -8,6 +8,14 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Hungarian vocabulary 2026-W52</title>
+      <description>20 words: English, then Hungarian.</description>
+      <guid isPermaLink="false">hungarian-vocab-2026-W52</guid>
+      <pubDate>Mon, 21 Dec 2026 19:46:59 +0000</pubDate>
+      <enclosure url="https://github.com/EmmaScully/hungarian-vocab/releases/download/week-2026-W52/hungarian-vocab-2026-W52.mp3" length="1400752" type="audio/mpeg"/>
+      <itunes:duration>175</itunes:duration>
+    </item>
+    <item>
       <title>Hungarian vocabulary 2026-W51</title>
       <description>100 words: English, then Hungarian.</description>
       <guid isPermaLink="false">hungarian-vocab-2026-W51</guid>
